@@ -1,4 +1,4 @@
-# Focus List
+# Cats
 
 A tiny task list for the Mac, looked after by two cats, Winnie and Dobby. They live at the bottom of your screen;
 rest the pointer on one and your list slides out.
@@ -7,9 +7,11 @@ rest the pointer on one and your list slides out.
 
 ## Install
 
-1. Unzip the download and move **Focus List** to Applications.
+1. Unzip the download and move **Cats** to Applications.
 2. Open it. macOS stops it the first time, because Apple hasn't checked this app. Click **Done**.
-3. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Focus List, and confirm.
+3. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Cats, and confirm.
+
+Until version 1.2.0 the app was called Focus List. If you have that one, delete it once Cats runs; your tasks and settings stay.
 
 You do this once. After that the app updates itself: it looks for a new version once a day and offers it when you
 right-click a cat and in **Settings…**. Nothing installs until you click it.
@@ -51,11 +53,13 @@ Claude app's files on your Mac; switch it off with **Tell me when Claude waits**
 
 Mac 上的小任务列表，由两只猫 Winnie 和 Dobby 看着。把鼠标停在猫身上，列表就会滑出来。
 
-1. 下载后解压，把 **Focus List** 拖到"应用程序"。
+1. 下载后解压，把 **Cats** 拖到"应用程序"。
 2. 打开一次。因为没有经过苹果认证，macOS 会拦住，点"完成"。
-3. 到 **系统设置 → 隐私与安全性**，往下拉，在 Focus List 旁边点 **仍要打开**。
+3. 到 **系统设置 → 隐私与安全性**，往下拉，在 Cats 旁边点 **仍要打开**。
 
 任务存在你自己电脑上的一个文本文件里。在猫身上点右键 → **Settings…**，可以换成你自己的文件（比如 Obsidian 里的笔记），也可以新建一个。
 数据只在你的 Mac 上，不需要账号。
+
+1.2.0 之前这个应用叫 Focus List。如果装过旧版，打开 Cats 之后把旧的删掉就行，任务和设置都会保留。
 
 以后不用重新下载：应用每天到 GitHub 看一次有没有新版本，有的话会出现在猫的右键菜单和 **Settings…** 里，点一下才会安装。
