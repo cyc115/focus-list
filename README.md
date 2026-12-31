@@ -11,7 +11,8 @@ rest the pointer on one and your list slides out.
 2. Open it. macOS stops it the first time, because Apple hasn't checked this app. Click **Done**.
 3. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Focus List, and confirm.
 
-You do this once per version.
+You do this once. After that the app updates itself: it looks for a new version once a day and offers it when you
+right-click a cat and in **Settings…**. Nothing installs until you click it.
 
 ## Your list is a text file
 
@@ -31,7 +32,8 @@ example in an Obsidian vault, or to make a new one. Changes go both ways.
 - Tasks you finish or delete stay in the file, ticked or crossed out.
 - Time spent and notes are kept by the app, not in the file.
 
-Nothing leaves your Mac: no account, no server, no tracking.
+Your list never leaves your Mac: no account, no server, no tracking. The app only asks GitHub once a day whether there is a
+new version.
 
 If you use the Claude app, a cat shows a small sign when a Claude Code chat waits for your answer. It reads that from the
 Claude app's files on your Mac; switch it off with **Tell me when Claude waits** in Settings.
@@ -54,4 +56,6 @@ Mac 上的小任务列表，由两只猫 Winnie 和 Dobby 看着。把鼠标停�
 3. 到 **系统设置 → 隐私与安全性**，往下拉，在 Focus List 旁边点 **仍要打开**。
 
 任务存在你自己电脑上的一个文本文件里。在猫身上点右键 → **Settings…**，可以换成你自己的文件（比如 Obsidian 里的笔记），也可以新建一个。
-数据只在你的 Mac 上，不需要账号，也不联网。
+数据只在你的 Mac 上，不需要账号。
+
+以后不用重新下载：应用每天到 GitHub 看一次有没有新版本，有的话会出现在猫的右键菜单和 **Settings…** 里，点一下才会安装。
