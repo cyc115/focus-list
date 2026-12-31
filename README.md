@@ -1,0 +1,57 @@
+# Focus List
+
+A tiny task list for the Mac, looked after by two cats, Winnie and Dobby. They live at the bottom of your screen;
+rest the pointer on one and your list slides out.
+
+**[Download the latest version](https://github.com/cyc115/focus-list/releases/latest)** (Macs with Apple silicon, macOS 14 or later)
+
+## Install
+
+1. Unzip the download and move **Focus List** to Applications.
+2. Open it. macOS stops it the first time, because Apple hasn't checked this app. Click **Done**.
+3. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Focus List, and confirm.
+
+You do this once per version.
+
+## Your list is a text file
+
+Your tasks are lines in a Markdown file on your Mac. Right-click a cat → **Settings…** to choose a file you have, for
+example in an Obsidian vault, or to make a new one. Changes go both ways.
+
+```markdown
+- [ ] Water the plants
+- [ ] Write the report 1h 📅 2027-01-15
+    - [ ] find the numbers
+- [ ] Dune #focus/reading
+```
+
+- A time at the end is an estimate: start the task's clock and a cat counts it down in yarn.
+- `#focus/reading` puts a task on a second list called "Reading".
+- Has the file other checkboxes too? Switch on **Only tasks tagged #focus**.
+- Tasks you finish or delete stay in the file, ticked or crossed out.
+- Time spent and notes are kept by the app, not in the file.
+
+Nothing leaves your Mac: no account, no server, no tracking.
+
+If you use the Claude app, a cat shows a small sign when a Claude Code chat waits for your answer. It reads that from the
+Claude app's files on your Mac; switch it off with **Tell me when Claude waits** in Settings.
+
+## Good to know
+
+- ⌃⌥T adds a task from anywhere.
+- Drag a cat to move it. Right-click for more. Size, style (3D or pixel) and how much they do are in Settings.
+- To remove the app, quit it, delete it from Applications, and delete `~/Library/Application Support/FocusList`
+  (your tasks are in there, in `Tasks.md`, unless you chose another file).
+
+---
+
+## 中文说明
+
+Mac 上的小任务列表，由两只猫 Winnie 和 Dobby 看着。把鼠标停在猫身上，列表就会滑出来。
+
+1. 下载后解压，把 **Focus List** 拖到"应用程序"。
+2. 打开一次。因为没有经过苹果认证，macOS 会拦住，点"完成"。
+3. 到 **系统设置 → 隐私与安全性**，往下拉，在 Focus List 旁边点 **仍要打开**。
+
+任务存在你自己电脑上的一个文本文件里。在猫身上点右键 → **Settings…**，可以换成你自己的文件（比如 Obsidian 里的笔记），也可以新建一个。
+数据只在你的 Mac 上，不需要账号，也不联网。
