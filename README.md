@@ -13,8 +13,9 @@ rest the pointer on one and your list slides out.
 
 Until version 1.2.0 the app was called Focus List. If you have that one, delete it once Cats runs; your tasks and settings stay.
 
-You do this once. After that the app updates itself: it looks for a new version once a day and offers it when you
-right-click a cat and in **Settings…**. Nothing installs until you click it.
+You do this once. After that the app updates itself: it looks for a new version once a day, installs it while you aren't using
+it, and starts again. To decide yourself, switch off **Update by itself** in **Settings…**; new versions then wait there for a click.
+Versions up to 1.6.0 always wait for that click.
 
 ## Your list is a text file
 
@@ -62,4 +63,5 @@ Mac 上的小任务列表，由两只猫 Winnie 和 Dobby 看着。把鼠标停�
 
 1.2.0 之前这个应用叫 Focus List。如果装过旧版，打开 Cats 之后把旧的删掉就行，任务和设置都会保留。
 
-以后不用重新下载：应用每天到 GitHub 看一次有没有新版本，有的话会出现在猫的右键菜单和 **Settings…** 里，点一下才会安装。
+以后不用重新下载：应用每天到 GitHub 看一次有没有新版本，有的话会自己装好再重新打开。
+想自己决定的话，在 **Settings…** 里关掉 **Update by itself**，新版本就会等你点一下再装。1.6.0 和更早的版本都需要点一下。
