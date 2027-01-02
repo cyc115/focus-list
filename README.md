@@ -35,8 +35,15 @@ example in an Obsidian vault, or to make a new one. Changes go both ways.
 - Tasks you finish or delete stay in the file, ticked or crossed out.
 - Time spent and notes are kept by the app, not in the file.
 
-Your list never leaves your Mac: no account, no server, no tracking. The app only asks GitHub once a day whether there is a
-new version.
+Your list stays on your Mac: no account, no server, no tracking. The app only asks GitHub once a day whether there is a new
+version, and uses AI only if you switch it on.
+
+## AI help, if you want it
+
+With a key from [OpenRouter](https://openrouter.ai/settings/keys) in **Settings…**, Cats can break a task into steps, guess which
+project it belongs to, and rate how much it matters in the long run. You pay OpenRouter for what you use, so give the key a
+spending limit. The words of your tasks, and the goals you type in Settings, are then sent to OpenRouter. Without a key nothing is
+sent and none of this shows. The key is kept in your Mac's Keychain.
 
 If you use the Claude app, a cat shows a small sign when a Claude Code chat waits for your answer. It reads that from the
 Claude app's files on your Mac; switch it off with **Tell me when Claude waits** in Settings.
@@ -60,6 +67,9 @@ Mac 上的小任务列表，由两只猫 Winnie 和 Dobby 看着。把鼠标停�
 
 任务存在你自己电脑上的一个文本文件里。在猫身上点右键 → **Settings…**，可以换成你自己的文件（比如 Obsidian 里的笔记），也可以新建一个。
 数据只在你的 Mac 上，不需要账号。
+
+想用 AI 的话，在 **Settings…** 里填一个 [OpenRouter](https://openrouter.ai/settings/keys) 的 key：可以把任务拆成步骤、猜它属于哪个项目、评估长期影响。
+费用由你付给 OpenRouter，建议给 key 设一个上限。任务的文字和你填的目标会发给 OpenRouter；不填 key 就什么都不发。
 
 1.2.0 之前这个应用叫 Focus List。如果装过旧版，打开 Cats 之后把旧的删掉就行，任务和设置都会保留。
 
