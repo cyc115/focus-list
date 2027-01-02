@@ -46,7 +46,7 @@ spending limit. The words of your tasks, and the goals you type in Settings, are
 sent and none of this shows. The key is kept in your Mac's Keychain.
 
 If you use the Claude app, a cat shows a small sign when a Claude Code chat waits for your answer. It reads that from the
-Claude app's files on your Mac; switch it off with **Tell me when Claude waits** in Settings.
+Claude app's files on your Mac; switch it off with **Bring me news** in Settings.
 
 ## Good to know
 
